@@ -1,0 +1,1 @@
+d:\GEN AI\Gen AI-day3\.gitignored:\GEN AI\Gen AI-day3\.gitignore
